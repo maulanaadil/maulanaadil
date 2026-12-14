@@ -1,4 +1,4 @@
-<a href="https://www.aallatif.my.id"><img src="assets/mark.svg" alt="aallatif.my.id" width="44" height="44"></a>
+<a href="https://www.aallatif.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg"><img src="assets/mark.svg" alt="aallatif.my.id" width="64" height="64"></picture></a>
 
 ### Senior Engineer
 
